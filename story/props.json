@@ -1,0 +1,115 @@
+{
+  "card_common": {
+    "division": "BIOSECURITY DIVISION",
+    "organization": "RESEARCH LABORATORY",
+    "clearance": "LEVEL 8 CLEARANCE",
+    "role": "SCIENTIST",
+    "specialization_label": "SPECIALIZATION",
+    "footer": "AUTHORIZED PERSONNEL ONLY",
+    "hazard_symbol": "Yellow triangular biohazard symbol",
+    "code_location": "Printed above the barcode at the lower right",
+    "barcode_note": "The game uses the printed LAB number; the graphical bars have not been decoded."
+  },
+  "scientists": [
+    {
+      "id": "rhea-malhotra",
+      "name": "Dr. Rhea Malhotra",
+      "specialization": "Neuroscientist",
+      "printed_code": "LAB-0875",
+      "barcode_digits": "0875",
+      "source_image": "data/props/rhea-malhotra.jpg"
+    },
+    {
+      "id": "dev-khanna",
+      "name": "Dr. Dev Khanna",
+      "specialization": "Environmental Scientist",
+      "printed_code": "LAB-0888",
+      "barcode_digits": "0888",
+      "source_image": "data/props/dev-khanna.jpg"
+    },
+    {
+      "id": "leena-kapoor",
+      "name": "Dr. Leena Kapoor",
+      "specialization": "Geneticist",
+      "printed_code": "LAB-0831",
+      "barcode_digits": "0831",
+      "source_image": "data/props/leena-kapoor.jpg"
+    },
+    {
+      "id": "kabir-mehta",
+      "name": "Dr. Kabir Mehta",
+      "specialization": "Robotics Scientist",
+      "printed_code": "LAB-0846",
+      "barcode_digits": "0846",
+      "source_image": "data/props/kabir-mehta.jpg"
+    },
+    {
+      "id": "arjun-rao",
+      "name": "Dr. Arjun Rao",
+      "specialization": "Astrophysicist",
+      "printed_code": "LAB-0827",
+      "barcode_digits": "0827",
+      "source_image": "data/props/arjun-rao.jpg"
+    },
+    {
+      "id": "ishaan-verma",
+      "name": "Dr. Ishaan Verma",
+      "specialization": "AI Research Scientist",
+      "printed_code": "LAB-0902",
+      "barcode_digits": "0902",
+      "source_image": "data/props/ishaan-verma.jpg"
+    },
+    {
+      "id": "tara-iyer",
+      "name": "Dr. Tara Iyer",
+      "specialization": "Microbiologist",
+      "printed_code": "LAB-0852",
+      "barcode_digits": "0852",
+      "source_image": "data/props/tara-iyer.jpg"
+    },
+    {
+      "id": "neil-banerjee",
+      "name": "Dr. Neil Banerjee",
+      "specialization": "Quantum Physicist",
+      "printed_code": "LAB-0863",
+      "barcode_digits": "0863",
+      "source_image": "data/props/neil-banerjee.jpg"
+    },
+    {
+      "id": "mira-sen",
+      "name": "Dr. Mira Sen",
+      "specialization": "Molecular Biologist",
+      "printed_code": "LAB-0814",
+      "barcode_digits": "0814",
+      "source_image": "data/props/mira-sen.jpg"
+    },
+    {
+      "id": "sana-qureshi",
+      "name": "Dr. Sana Qureshi",
+      "specialization": "Biochemist",
+      "printed_code": "LAB-0894",
+      "barcode_digits": "0894",
+      "source_image": "data/props/sana-qureshi.jpg"
+    }
+  ],
+  "android": {
+    "designation": "RK800",
+    "name": "RK",
+    "number": "800",
+    "shared_for_all_scientists": true,
+    "source_image": "data/props/android.jpg",
+    "marking": "RK800 beside a barcode and triangular symbol",
+    "note": "The poster gives a model designation, not an individual human name."
+  },
+  "system_failure": {
+    "message": "I SEE HUMANS BUT NO HUMANITY",
+    "debugger": "COM2",
+    "port": "0x2f8",
+    "baud_rate": "19200",
+    "footer": "---SYSTEM FAILURE---",
+    "source_image": "data/props/system-failure.jpg",
+    "transcription_note": "Upper diagnostic rows and surrounding boilerplate are partly cropped or obscured by glare. Full original photograph retained; uncertain text is not invented."
+  },
+  "pseudocode_file": "story/merge-sort.txt",
+  "shutdown_answer": "00129"
+}

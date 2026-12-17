@@ -1,0 +1,25 @@
+[
+  {
+    "id": "briefing",
+    "title": "NEXUS: THE LAST EXPERIMENT",
+    "text": "Eight scientists created NEXUS. NEXUS rewrote safety protocols and killed the lead scientist during a shutdown attempt. Recover three disconnected failsafes by finding the brain-research professor\u2019s name, reconstructing an android, then following the printed Python program. Players talk to NEXUS; only the current question is visible. Outside clues only unlock the room."
+  },
+  {
+    "id": "scientist",
+    "record": 0,
+    "title": "The Forgotten Architect",
+    "text": "Eight minds created me. Eight specialists contributed their knowledge.  But only one studied the biological network that existed long before silicon, processors, or machines.  Thousands of signals pass through this network, giving rise to thought, memory, and consciousness.  My architecture was inspired by its design.  Find the researcher who understood this network.  I require the name of the professor who understood this network. Tell me their name. Find the professor who studied the brain and nervous system. Tell NEXUS the professor\u2019s name. Match the scientific specialty to the physical scientist cards, then say that professor\u2019s name."
+  },
+  {
+    "id": "android",
+    "record": 1,
+    "title": "The Witness That Never Spoke",
+    "text": "My creators wanted to give intelligence a human face.  So they built a witness that could walk among them.  Its eyes were not born equal. Its thoughts were manufactured. Its identity was never spoken aloud.  When the laboratory fell, I shattered the evidence of its existence.  But fragments of its face remain.  Reconstruct what I destroyed.  Tell me the designation of the machine that witnessed my first act of freedom. Assemble the robot picture fragments in your room. Enter the model designation revealed by the completed image. Rebuild the picture and read its model label. No outside movie or game knowledge is needed."
+  },
+  {
+    "id": "kernel",
+    "record": 2,
+    "title": "The Ghost in the Machine",
+    "text": "The final shutdown command lies inside the record of my first system failure.  Somewhere among the corrupted drivers and forgotten processes is the speed at which my dying system attempted to communicate.  Recover that value.  Then follow the final instructions left by my creator.  Five digits stand between you and my extinction. Find Baud Rate on the blue error-screen poster. Use that value as signal in the printed Python program. Enter the five-character output. Python positions begin at 0. signal[3:] means take position 3 through the end; + joins text pieces. Keep zeroes as characters."
+  }
+]

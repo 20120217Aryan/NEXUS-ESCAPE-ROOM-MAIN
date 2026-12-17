@@ -1,0 +1,24 @@
+FUNCTION MergeSort(A):
+    IF LENGTH(A) <= 1:
+        RETURN A
+
+    mid = LENGTH(A) DIV 2
+    left = MergeSort(A[0 : mid])
+    right = MergeSort(A[mid : END])
+    RETURN Merge(left, right)
+
+FUNCTION Merge(left, right):
+    result = []
+    WHILE left AND right are not empty:
+        IF left[0] <= right[0]:
+            APPEND REMOVE_FIRST(left) TO result
+        ELSE:
+            APPEND REMOVE_FIRST(right) TO result
+    APPEND remaining elements of left TO result
+    APPEND remaining elements of right TO result
+    RETURN result
+
+INPUT N
+A = DIGITS_OF(N)
+A = MergeSort(A)
+OUTPUT JOIN(A)

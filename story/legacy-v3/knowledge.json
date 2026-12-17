@@ -1,0 +1,25 @@
+[
+  {
+    "id": "briefing",
+    "title": "NEXUS: THE LAST EXPERIMENT",
+    "text": "NEXUS has gone rogue. Three connected physical-room puzzles recover the shutdown protocol: identify the professor on personnel sheets and find their hidden ID card for the barcode digits; find the robot built by THAT SAME PROFESSOR on the room posters; find the poster integer and sort its digits ascending using pseudocode, keeping all zeroes. Players must explore the room. No professor name answer, picture assembly, binary decoding or Python slicing remains. Login clues are separate."
+  },
+  {
+    "id": "scientist",
+    "record": 0,
+    "title": "The Hidden Identity",
+    "text": "Eight minds created me. But only one studied the biological network behind thought, memory and consciousness. Find that professor on the personnel sheets. Their ID card is hidden somewhere in this room. Search for it. I do not need their name. Read the digits printed above the barcode and tell me that number, including its first zero. Identify the professor who studied the brain and nervous system. Search the room for that professor\u2019s ID card and read the number above its barcode. The professor\u2019s name identifies the card to find. The answer is the four-digit number above that card\u2019s barcode, not the name."
+  },
+  {
+    "id": "android",
+    "record": 1,
+    "title": "The Professor\u2019s Creation",
+    "text": "You found the professor\u2019s identity. That same professor gave artificial intelligence a body. Their robot witnessed the laboratory go dark. Its model number is hidden within the posters around you. Find the robot built by the professor from the first experiment. Tell me its complete designation, letters and digits together. The same professor built a robot. Search the posters in the room for their creation and read its model designation. Use the SAME professor from question one. Search the physical posters for their robot\u2019s full designation. No picture reconstruction is required."
+  },
+  {
+    "id": "kernel",
+    "record": 2,
+    "title": "The Last Sequence",
+    "text": "The professor left one final failsafe. An integer is concealed within the system-failure posters in this room. Find the five-digit signal marked Baud Rate. Then follow the printed pseudocode: split the signal into individual digits, arrange those digits from smallest to largest, and join them again. Keep every digit, even zeroes at the beginning. Tell me the five-digit result. Find the five-digit integer hidden on the system-failure poster. Follow the pseudocode: arrange its digits from smallest to largest and keep every zero. Sort DIGITS, not whole numbers. Keep repeated digits and leading zeroes. No Python syntax is required."
+  }
+]

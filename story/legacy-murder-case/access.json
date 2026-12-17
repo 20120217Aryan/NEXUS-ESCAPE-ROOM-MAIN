@@ -1,0 +1,9 @@
+{
+  "password_one": "ATHENA",
+  "password_two": "409",
+  "password_one_label": "Archive key",
+  "password_two_label": "Security code",
+  "card_code": "REWIND",
+  "duration_seconds": 600,
+  "placeholder_clues": true
+}

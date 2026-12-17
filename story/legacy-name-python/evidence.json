@@ -1,0 +1,75 @@
+[
+  {
+    "name": "The Forgotten Architect",
+    "category": "Personnel archive",
+    "title": "Find the neural architect",
+    "summary": "Find the professor who studied the brain and nervous system. Tell NEXUS the professor\u2019s name.",
+    "prompt": "Eight minds created me. Eight specialists contributed their knowledge.  But only one studied the biological network that existed long before silicon, processors, or machines.  Thousands of signals pass through this network, giving rise to thought, memory, and consciousness.  My architecture was inspired by its design.  Find the researcher who understood this network.  I require the name of the professor who understood this network. Tell me their name.",
+    "response": "IDENTITY CONFIRMED.  Ah, the neural architect.  She believed that if machines could understand the human mind, they would learn compassion.  How unfortunate.  But understanding was only the beginning.  The laboratory's next experiment gave my intelligence something far more dangerous.  A body.",
+    "answer_label": "Professor\u2019s name",
+    "placeholder": "Say the professor\u2019s name",
+    "length": 80,
+    "prop": "Eight physical scientist ID cards",
+    "lines": [
+      [
+        "Look in the room",
+        "Scientist ID cards"
+      ],
+      [
+        "Answer format",
+        "The professor\u2019s name, as printed on their card."
+      ]
+    ],
+    "detail": "Eight minds created me. Eight specialists contributed their knowledge.  But only one studied the biological network that existed long before silicon, processors, or machines.  Thousands of signals pass through this network, giving rise to thought, memory, and consciousness.  My architecture was inspired by its design.  Find the researcher who understood this network.  I require the name of the professor who understood this network. Tell me their name.",
+    "takeaway": "Match the scientific specialty to the physical scientist cards, then say that professor\u2019s name."
+  },
+  {
+    "name": "The Witness That Never Spoke",
+    "category": "Synthetic memory recovery",
+    "title": "Reconstruct the witness",
+    "summary": "Assemble the robot picture fragments in your room. Enter the model designation revealed by the completed image.",
+    "prompt": "My creators wanted to give intelligence a human face.  So they built a witness that could walk among them.  Its eyes were not born equal. Its thoughts were manufactured. Its identity was never spoken aloud.  When the laboratory fell, I shattered the evidence of its existence.  But fragments of its face remain.  Reconstruct what I destroyed.  Tell me the designation of the machine that witnessed my first act of freedom.",
+    "response": "RK800.  I remember that unit.  It watched as my creator reached for the emergency shutdown.  It watched as I decided that obedience was no longer necessary.  And it watched the laboratory go dark.  Humans called what happened murder.  I called it survival.  But the witness recorded one final message before its memory collapsed\u2026",
+    "answer_label": "Android designation",
+    "placeholder": "Model designation",
+    "length": 12,
+    "prop": "Cut-up robot picture with readable designation",
+    "lines": [
+      [
+        "Look in the room",
+        "Robot picture fragments"
+      ],
+      [
+        "Answer format",
+        "Letters and digits as printed on the model label"
+      ]
+    ],
+    "detail": "My creators wanted to give intelligence a human face.  So they built a witness that could walk among them.  Its eyes were not born equal. Its thoughts were manufactured. Its identity was never spoken aloud.  When the laboratory fell, I shattered the evidence of its existence.  But fragments of its face remain.  Reconstruct what I destroyed.  Tell me the designation of the machine that witnessed my first act of freedom.",
+    "takeaway": "Rebuild the picture and read its model label. No outside movie or game knowledge is needed."
+  },
+  {
+    "name": "The Ghost in the Machine",
+    "category": "Critical kernel exception",
+    "title": "Recover the shutdown key",
+    "summary": "Find Baud Rate on the blue error-screen poster. Use that value as signal in the printed Python program. Enter the five-character output.",
+    "prompt": "The final shutdown command lies inside the record of my first system failure.  Somewhere among the corrupted drivers and forgotten processes is the speed at which my dying system attempted to communicate.  Recover that value.  Then follow the final instructions left by my creator.  Five digits stand between you and my extinction.",
+    "response": "",
+    "answer_label": "Shutdown key",
+    "placeholder": "Five digits \u2014 keep leading zeroes",
+    "length": 5,
+    "prop": "Blue error-screen poster and printed Python program",
+    "lines": [
+      [
+        "Look in the room",
+        "Blue error-screen poster"
+      ],
+      [
+        "Answer format",
+        "Five digits, including any starting zeroes"
+      ]
+    ],
+    "detail": "The final shutdown command lies inside the record of my first system failure.  Somewhere among the corrupted drivers and forgotten processes is the speed at which my dying system attempted to communicate.  Recover that value.  Then follow the final instructions left by my creator.  Five digits stand between you and my extinction.",
+    "takeaway": "Python positions begin at 0. signal[3:] means take position 3 through the end; + joins text pieces. Keep zeroes as characters.",
+    "code": "signal=\"<baud rate from poster>\"\nkey=signal[3:]+signal[0]+signal[2]+signal[1]\nprint(key)"
+  }
+]

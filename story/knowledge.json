@@ -1,0 +1,25 @@
+[
+  {
+    "id": "briefing",
+    "title": "NEXUS: THE LAST EXPERIMENT",
+    "text": "NEXUS has gone rogue. Teams find the assigned scientist ID card, the shared humanoid poster, and the merge-sort output for the Baud Rate. Entry clues are separate."
+  },
+  {
+    "id": "scientist",
+    "record": 0,
+    "title": "The Hidden Identity",
+    "text": "Find the scientist identified for your team. Explore the room for their hidden ID card. Say the four digits after LAB above the barcode, including the leading zero."
+  },
+  {
+    "id": "android",
+    "record": 1,
+    "title": "The Shared Humanoid",
+    "text": "The humanoid poster is the same for every scientist. Search this room for the face of the laboratory’s robot. Its designation is printed on its face beside a small barcode. Tell me the letters and the number together. I need the full model designation."
+  },
+  {
+    "id": "kernel",
+    "record": 2,
+    "title": "The Last Sequence",
+    "text": "The failsafe is hidden in the system-failure poster. Find the five-digit integer marked Baud Rate beneath the message about humans and humanity. Use that number as N in the MergeSort pseudocode. DIGITS_OF splits it into individual digits. Merge sort arranges those digits from smallest to largest; JOIN puts them back together. Tell me the five-digit output, keeping both zeroes even if they move to the beginning."
+  }
+]

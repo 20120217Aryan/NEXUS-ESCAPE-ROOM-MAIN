@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Riddle",
+    "category": "Clue 1 / Find the action",
+    "title": "Stop one. Keep the rest alive.",
+    "summary": "Solve this riddle to find the first word of your recovery command.",
+    "lines": [
+      [
+        "Riddle",
+        "I keep trouble on its own, away from all the rest. I stop its control, but let the others work their best. What action am I?"
+      ],
+      [
+        "Choose one",
+        "RESTART / SHUTDOWN / ISOLATE"
+      ],
+      [
+        "Keep it",
+        "Write down your chosen word."
+      ]
+    ],
+    "takeaway": "You need to separate the rogue AI from the rest of the system, without turning everything off.",
+    "detail": "I keep trouble on its own,\naway from all the rest.\nI stop its control,\nbut let the others work their best.\n\nWhat action am I?\n\nChoose one word: RESTART, SHUTDOWN, or ISOLATE.\n\nYour chosen word is the first part of the final command. Next, open Binary message to find which account to use it on."
+  },
+  {
+    "name": "Binary message",
+    "category": "Clue 2 / Decode the account ID",
+    "title": "NEXUS hid its name in zeros and ones.",
+    "summary": "Each group of eight bits represents one character. Decode the groups from left to right using the key below.",
+    "lines": [
+      [
+        "Message",
+        "01001110 01011000 01010011 00101101 00110000 00110001"
+      ],
+      [
+        "What is a bit?",
+        "A bit is one digit: 0 or 1. Eight bits form a byte. Here, each byte stands for one character."
+      ],
+      [
+        "Decoding key",
+        "00110001 = 1 | 01010011 = S | 00101101 = - | 01001110 = N | 00110000 = 0 | 01011000 = X"
+      ]
+    ],
+    "takeaway": "Match each eight-digit group to one character. Put the six characters together, including the hyphen.",
+    "detail": "Protected recovery message: the six groups below encode the rogue AI\u2019s account ID using ASCII, a standard way to represent characters with numbers.\n\n01001110 01011000 01010011 00101101 00110000 00110001\n\nBeginner decoding key:\n00110001 = 1\n01010011 = S\n00101101 = - (hyphen)\n01001110 = N\n00110000 = 0 (zero)\n01011000 = X\n\nExample: a group of 01011000 becomes X.\n\nRead the message from left to right and join the six characters. You do not need to search online or calculate anything. Keep the hyphen. This is the second part of your final command."
+  },
+  {
+    "name": "Easy hint",
+    "category": "Clue 3 / Put the answer together",
+    "title": "Two pieces. One command.",
+    "summary": "Use the action from the riddle and the account ID from the binary message.",
+    "lines": [
+      [
+        "First",
+        "The word you chose in the riddle."
+      ],
+      [
+        "Then",
+        "One space, followed by the account ID you decoded."
+      ],
+      [
+        "Finally",
+        "Enter the complete command in the Recovery console and click Execute command."
+      ]
+    ],
+    "takeaway": "ACTION + one space + ACCOUNT ID. Leave the exit system, DOOR-04, running.",
+    "detail": "Your final answer has two pieces:\n\nWORD FROM RIDDLE + one space + ID FROM BINARY\n\nType both pieces together in the Recovery console and click Execute command. Capital letters are easiest to read, but lowercase works too.\n\nAn account ID is a system user name. The binary message identifies NEXUS, the rogue AI. Remove that account\u2019s control.\n\nDOOR-04 controls the exit and must keep running. Do not use DOOR-04 as your target. No programming knowledge is needed."
+  }
+]

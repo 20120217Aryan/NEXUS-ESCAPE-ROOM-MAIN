@@ -1,0 +1,10 @@
+{
+  "password_one": "23:49",
+  "password_two": "409",
+  "password_one_label": "Time of death",
+  "password_two_label": "Security override",
+  "card_code": "REWIND",
+  "card_code_label": "Time-travel access card",
+  "duration_seconds": 600,
+  "placeholder_clues": true
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "briefing",
+    "title": "Case briefing",
+    "record": null,
+    "text": "NEXUS guides players through the Voss case. Find the exact time Doctor Elias Voss died. There are ten minutes after activation. Read all three full records: security log (what happened and when), medical report (which event marks death), and Vale's statement (check the alibi). Match the medical finding to the security log, enter HH:MM in 24-hour time, then Verify. Reading records and entering a time can also be requested by voice; submission needs an explicit request. NEXUS cannot operate physical doors or lights in this prototype."
+  },
+  {
+    "id": "security",
+    "title": "Security log",
+    "record": 0,
+    "text": "The facility recorded these events on the same clock:\n\n23:41 — Dr. Voss enters the room.\n23:47 — The security camera stops recording.\n23:49 — Voss's health monitor stops.\n23:52 — Director Vale calls for help.\n\nThe camera stopping and the call for help are separate events. Do not assume either one is the time of death.\n\nNext: read the medical report. It tells you which event to use."
+  },
+  {
+    "id": "medical",
+    "title": "Medical report",
+    "record": 1,
+    "text": "The doctor's findings:\n\n• Voss died after exposure to a poison called N-7.\n• His health monitor stopped at the moment of death.\n• The monitor had no recording delay. Its timestamp is accurate.\n\nWhat this means:\nFind the row in the security log where the health monitor stops. Use that row's time, rather than the camera time or the call-for-help time.\n\nThe poison's name is background information; you do not need scientific knowledge to solve the puzzle."
+  },
+  {
+    "id": "alibi",
+    "title": "Vale’s statement",
+    "record": 2,
+    "text": "Vale's statement:\n“I left the facility at 23:40. I did not return.”\n\nThe access log:\n23:46 — The cabinet containing N-7 is opened.\n23:48 — Vale's pass opens the room door.\n\nWhat this means:\nThe access log conflicts with Vale's story. It does not establish who actually carried the pass or explain a motive.\n\nFor your answer, return to the security log and medical report. Enter the time of death as HH:MM, using the 24-hour clock. Read all three records before submitting."
+  },
+  {
+    "id": "resolution",
+    "title": "Verified conclusion",
+    "solved_only": true,
+    "record": null,
+    "text": "After verification, the time of death is 23:49. Voss's health monitor stopped then, and the medical report confirms it stopped exactly at death with no delay. The camera stopping earlier and Vale's later call do not establish death. Vale's pass conflicts with her statement, but does not prove who used it or a motive. This case is complete; do not invent follow-up rooms."
+  },
+  {
+    "id": "medical-meaning",
+    "title": "How to interpret the medical finding",
+    "record": 1,
+    "text": "A health monitor is the biometric sensor in this case. No delay means it logged the event immediately. The examiner checked its clock. This is a specific finding about this fictional device, not a general rule about all medical monitors. The report establishes which event marks death, not who was in the room or who caused it."
+  },
+  {
+    "id": "alibi-reasoning",
+    "title": "Access credentials and an alibi",
+    "record": 2,
+    "text": "An alibi is a claim of being elsewhere. A pass being used after Vale claims to have left contradicts her story, but cannot identify who carried the pass. An unlocked cabinet does not prove who took poison. There is no established motive or confession. Your task is the time of death, not proving a murderer."
+  },
+  {
+    "id": "timeline-reading",
+    "title": "Separate events from their meaning",
+    "record": 0,
+    "text": "The camera stopping, the health monitor stopping, and the call for help are distinct events. A call can be made after the incident; its time alone does not prove death. Read the medical report to learn which timeline event actually establishes death. Do not choose the latest timestamp automatically."
+  }
+]

@@ -1,0 +1,9 @@
+fastapi==0.162.0
+uvicorn==0.54.0
+httpx==0.28.1
+kokoro-onnx==0.6.1
+soundfile==0.14.0
+faster-whisper==1.2.1
+av==19.0.2
+onnxruntime==1.31.1
+numpy==2.5.4

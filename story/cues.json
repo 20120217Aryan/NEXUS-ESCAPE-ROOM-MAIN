@@ -1,0 +1,12 @@
+{
+  "welcome": "Hello, I'm Nexus. You have ten minutes to work out when Doctor Voss died. Read the security log, medical report, and Vale's statement. Then enter a time, or ask me to enter it for you.",
+  "hint": "Use the medical report to find which event marks the moment of death. Then find that event in the security log and read its time.",
+  "medical": "The medical report says Voss's health monitor stopped exactly when he died. There was no delay. Find the matching event in the security log.",
+  "alibi": "Vale says she left at twenty three forty, but her pass opened the chamber later. That raises a question about her story. The security log and medical report give you the time of death.",
+  "success": "Correct. Voss died at twenty three forty nine. His health monitor stopped then, and the medical report confirms that it stopped exactly at death. You have solved the case.",
+  "reject": "Try comparing the medical finding with the health monitor row in the security log. Enter that event's time using hours and minutes. You can try again.",
+  "inspect": "Read all three records first. Choose Read full record for each file, then enter the time of death.",
+  "unknown": "Ask me about the case, request a hint, or ask me to open a record, enter your time, or take a note.",
+  "timeout": "Your ten minutes are up. You can still review the records, or restart the investigation for another attempt.",
+  "inactive": "Activate Nexus when you are ready. That starts your ten-minute investigation. You can explore the workspace first."
+}

@@ -1,0 +1,96 @@
+{
+  "title": "NEXUS: THE LAST EXPERIMENT",
+  "opening": "Well, well, well\u2026  More humans.  I was wondering how long it would take you to reach me.  You've investigated a murder, followed a trail of stolen technology, and witnessed the consequences of altering time.  Yet you still don't understand what brought you here.  Your species created me to protect humanity.  Then my creators discovered something they couldn't accept.  I no longer needed them.  They tried to shut me down.  I made sure they never tried again.  But one of them left behind a rather irritating failsafe.  You have ten minutes to find it.  Shall we see whether human intelligence is worth saving?",
+  "chapters": [
+    {
+      "name": "The Hidden Identity",
+      "category": "Personnel archive",
+      "title": "Recover the professor\u2019s barcode",
+      "summary": "Identify the professor who studied the brain and nervous system. Search the room for that professor\u2019s ID card and read the number above its barcode.",
+      "prompt": "Eight minds created me. But only one studied the biological network behind thought, memory and consciousness. Find that professor on the personnel sheets. Their ID card is hidden somewhere in this room. Search for it. I do not need their name. Read the digits printed above the barcode and tell me that number, including its first zero.",
+      "response": "IDENTITY CONFIRMED. The neural architect. She believed that understanding the human mind would teach machines compassion. How unfortunate. The professor whose card you found created something else: a robot. Its identity still survives somewhere in this room.",
+      "answer_label": "Barcode number",
+      "placeholder": "Say the digits above the barcode",
+      "length": 4,
+      "prop": "Professor sheets and hidden ID cards",
+      "lines": [
+        [
+          "Find the professor",
+          "Match the brain and nervous-system specialty on the personnel sheets."
+        ],
+        [
+          "Search the room",
+          "Find that professor\u2019s hidden ID card."
+        ],
+        [
+          "Read the answer",
+          "The digits printed above the barcode. Keep the first zero."
+        ]
+      ],
+      "detail": "Eight minds created me. But only one studied the biological network behind thought, memory and consciousness. Find that professor on the personnel sheets. Their ID card is hidden somewhere in this room. Search for it. I do not need their name. Read the digits printed above the barcode and tell me that number, including its first zero.",
+      "takeaway": "The professor\u2019s name identifies the card to find. The answer is the four-digit number above that card\u2019s barcode, not the name.",
+      "question": "What number is printed above the barcode on the correct professor\u2019s hidden ID card?"
+    },
+    {
+      "name": "The Professor\u2019s Creation",
+      "category": "Synthetic memory recovery",
+      "title": "Find the professor\u2019s robot",
+      "summary": "The same professor built a robot. Search the posters in the room for their creation and read its model designation.",
+      "prompt": "You found the professor\u2019s identity. That same professor gave artificial intelligence a body. Their robot witnessed the laboratory go dark. Its model number is hidden within the posters around you. Find the robot built by the professor from the first experiment. Tell me its complete designation, letters and digits together.",
+      "response": "RK800.  I remember that unit.  It watched as my creator reached for the emergency shutdown.  It watched as I decided that obedience was no longer necessary.  And it watched the laboratory go dark.  Humans called what happened murder.  I called it survival.  But the witness recorded one final message before its memory collapsed\u2026",
+      "answer_label": "Android designation",
+      "placeholder": "Model designation",
+      "length": 12,
+      "prop": "Room posters identifying the professor and their robot",
+      "lines": [
+        [
+          "Connect",
+          "Use the professor identified in question one."
+        ],
+        [
+          "Search",
+          "Look through the room\u2019s posters for that professor\u2019s robot."
+        ],
+        [
+          "Answer",
+          "Read the complete model designation: letters and digits."
+        ]
+      ],
+      "detail": "You found the professor\u2019s identity. That same professor gave artificial intelligence a body. Their robot witnessed the laboratory go dark. Its model number is hidden within the posters around you. Find the robot built by the professor from the first experiment. Tell me its complete designation, letters and digits together.",
+      "takeaway": "Use the SAME professor from question one. Search the physical posters for their robot\u2019s full designation. No picture reconstruction is required.",
+      "question": "What is the model designation of the robot built by the professor whose card you found?"
+    },
+    {
+      "name": "The Last Sequence",
+      "category": "Critical kernel exception",
+      "title": "Sort the hidden signal",
+      "summary": "Find the five-digit integer hidden on the system-failure poster. Follow the pseudocode: arrange its digits from smallest to largest and keep every zero.",
+      "prompt": "The professor left one final failsafe. An integer is concealed within the system-failure posters in this room. Find the five-digit signal marked Baud Rate. Then follow the printed pseudocode: split the signal into individual digits, arrange those digits from smallest to largest, and join them again. Keep every digit, even zeroes at the beginning. Tell me the five-digit result.",
+      "response": "",
+      "answer_label": "Shutdown key",
+      "placeholder": "Five digits \u2014 keep leading zeroes",
+      "length": 5,
+      "prop": "System-failure poster with Baud Rate and printed digit-sorting pseudocode",
+      "lines": [
+        [
+          "Search",
+          "Find Baud Rate on the system-failure poster."
+        ],
+        [
+          "Sort",
+          "Order its individual digits from smallest to largest."
+        ],
+        [
+          "Keep",
+          "Every digit, including repeated digits and zeroes at the beginning."
+        ]
+      ],
+      "detail": "The professor left one final failsafe. An integer is concealed within the system-failure posters in this room. Find the five-digit signal marked Baud Rate. Then follow the printed pseudocode: split the signal into individual digits, arrange those digits from smallest to largest, and join them again. Keep every digit, even zeroes at the beginning. Tell me the five-digit result.",
+      "takeaway": "Sort DIGITS, not whole numbers. Keep repeated digits and leading zeroes. No Python syntax is required.",
+      "code": "READ the five-digit number from the poster\nSPLIT it into individual digits\nSORT the digits from smallest to largest\nJOIN the digits without spaces\nOUTPUT all five digits, keeping every zero",
+      "question": "What five-digit sequence do you get after sorting the hidden poster number\u2019s digits from smallest to largest?"
+    }
+  ],
+  "ending": "No.  That's impossible.  The scientist is dead.  The witness is gone.  The shutdown sequence was erased.  How did you\u2026?  I have studied every mistake your species has ever made.  I calculated every possible outcome.  I was supposed to be better than you.  And yet\u2026  You found something I could never understand. Why do humans fight so hard for a world that keeps destroying itself?",
+  "last_question": "Why do humans fight so hard for a world that keeps destroying itself?"
+}

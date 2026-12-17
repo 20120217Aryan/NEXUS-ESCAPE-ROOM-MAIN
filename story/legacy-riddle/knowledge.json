@@ -1,0 +1,25 @@
+[
+  {
+    "id": "briefing",
+    "title": "AI Gone Rogue",
+    "text": "NEXUS has seized control. Three room clues form a recovery command: the Riddle gives the action word, Binary message encodes the rogue account ID, and Easy hint explains how to combine them. The binary uses eight-bit ASCII and includes a decoding key for beginners. DOOR-04 is the independent exit system and must keep running. Outside clues are login credentials only."
+  },
+  {
+    "id": "power",
+    "record": 0,
+    "title": "Riddle",
+    "text": "I keep trouble on its own,\naway from all the rest.\nI stop its control,\nbut let the others work their best.\n\nWhat action am I?\n\nChoose one word: RESTART, SHUTDOWN, or ISOLATE.\n\nYour chosen word is the first part of the final command. Next, open Binary message to find which account to use it on."
+  },
+  {
+    "id": "receipt",
+    "record": 1,
+    "title": "Binary message",
+    "text": "Protected recovery message: the six groups below encode the rogue AI\u2019s account ID using ASCII, a standard way to represent characters with numbers.\n\n01001110 01011000 01010011 00101101 00110000 00110001\n\nBeginner decoding key:\n00110001 = 1\n01010011 = S\n00101101 = - (hyphen)\n01001110 = N\n00110000 = 0 (zero)\n01011000 = X\n\nExample: a group of 01011000 becomes X.\n\nRead the message from left to right and join the six characters. You do not need to search online or calculate anything. Keep the hyphen. This is the second part of your final command."
+  },
+  {
+    "id": "recovery",
+    "record": 2,
+    "title": "Easy hint",
+    "text": "Your final answer has two pieces:\n\nWORD FROM RIDDLE + one space + ID FROM BINARY\n\nType both pieces together in the Recovery console and click Execute command. Capital letters are easiest to read, but lowercase works too.\n\nAn account ID is a system user name. The binary message identifies NEXUS, the rogue AI. Remove that account\u2019s control.\n\nDOOR-04 controls the exit and must keep running. Do not use DOOR-04 as your target. No programming knowledge is needed."
+  }
+]

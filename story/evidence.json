@@ -1,0 +1,90 @@
+[
+  {
+    "name": "The Hidden Identity",
+    "category": "Personnel archive",
+    "title": "Recover the professor’s barcode",
+    "summary": "Find the assigned scientist’s hidden ID card and read the four digits after LAB, above the barcode.",
+    "prompt": "Find the scientist identified for your team. Explore the room for their hidden ID card. Say the four digits after LAB above the barcode, including the leading zero.",
+    "response": "Identity record recovered. Every scientist used the same humanoid unit in this laboratory. Its designation is still printed on a poster somewhere around you. Find it.",
+    "answer_label": "Barcode number",
+    "placeholder": "Say the digits above the barcode",
+    "length": 4,
+    "prop": "One of ten hidden scientist ID cards",
+    "lines": [
+      [
+        "Find",
+        "Match the scientist name or specialization NEXUS gives your team."
+      ],
+      [
+        "Search",
+        "Explore the room for their hidden ID card."
+      ],
+      [
+        "Read",
+        "Say the four digits after LAB above the barcode, including the leading zero."
+      ]
+    ],
+    "detail": "Find the scientist identified for your team. Explore the room for their hidden ID card. Say the four digits after LAB above the barcode, including the leading zero.",
+    "takeaway": "The professor’s name identifies the card to find. The answer is the four-digit number above that card’s barcode, not the name.",
+    "question": "What four digits are printed above the barcode on your assigned scientist’s hidden ID card?"
+  },
+  {
+    "name": "The Shared Humanoid",
+    "category": "Synthetic memory recovery",
+    "title": "Identify the humanoid",
+    "summary": "Find the shared humanoid poster. Read its full model designation, letters and number together.",
+    "prompt": "The humanoid poster is the same for every scientist. Search this room for the face of the laboratory’s robot. Its designation is printed on its face beside a small barcode. Tell me the letters and the number together. I need the full model designation.",
+    "response": "RK800.  I remember that unit.  It watched as my creator reached for the emergency shutdown.  It watched as I decided that obedience was no longer necessary.  And it watched the laboratory go dark.  Humans called what happened murder.  I called it survival.  But the witness recorded one final message before its memory collapsed…",
+    "answer_label": "Android designation",
+    "placeholder": "Model designation",
+    "length": 12,
+    "prop": "One shared humanoid poster for all ten scientists",
+    "lines": [
+      [
+        "Search",
+        "Find the humanoid face poster in the room."
+      ],
+      [
+        "Read",
+        "Look beside the small barcode on the face."
+      ],
+      [
+        "Answer",
+        "Say the letters and number together."
+      ]
+    ],
+    "detail": "The humanoid poster is the same for every scientist. Search this room for the face of the laboratory’s robot. Its designation is printed on its face beside a small barcode. Tell me the letters and the number together. I need the full model designation.",
+    "takeaway": "All scientist routes use the same humanoid poster. Read the full printed designation, not the professor’s name.",
+    "question": "What letters and number are printed on the shared humanoid poster?"
+  },
+  {
+    "name": "The Last Sequence",
+    "category": "Critical kernel exception",
+    "title": "Sort the hidden signal",
+    "summary": "Find Baud Rate on the system-failure poster and apply the MergeSort pseudocode to its digits, preserving zeroes.",
+    "prompt": "The failsafe is hidden in the system-failure poster. Find the five-digit integer marked Baud Rate beneath the message about humans and humanity. Use that number as N in the MergeSort pseudocode. DIGITS_OF splits it into individual digits. Merge sort arranges those digits from smallest to largest; JOIN puts them back together. Tell me the five-digit output, keeping both zeroes even if they move to the beginning.",
+    "response": "",
+    "answer_label": "Shutdown key",
+    "placeholder": "Five digits — keep leading zeroes",
+    "length": 5,
+    "prop": "System-failure poster and supplied MergeSort pseudocode",
+    "lines": [
+      [
+        "Search",
+        "Find Baud Rate on the system-failure poster."
+      ],
+      [
+        "Sort",
+        "Order its individual digits from smallest to largest."
+      ],
+      [
+        "Keep",
+        "Every digit, including repeated digits and zeroes at the beginning."
+      ]
+    ],
+    "detail": "The failsafe is hidden in the system-failure poster. Find the five-digit integer marked Baud Rate beneath the message about humans and humanity. Use that number as N in the MergeSort pseudocode. DIGITS_OF splits it into individual digits. Merge sort arranges those digits from smallest to largest; JOIN puts them back together. Tell me the five-digit output, keeping both zeroes even if they move to the beginning.",
+    "takeaway": "Sort individual digits ascending with merge sort. JOIN returns a string, so leading zeroes remain.",
+    "code": "FUNCTION MergeSort(A):\n    IF LENGTH(A) <= 1:\n        RETURN A\n\n    mid = LENGTH(A) DIV 2\n    left = MergeSort(A[0 : mid])\n    right = MergeSort(A[mid : END])\n    RETURN Merge(left, right)\n\nFUNCTION Merge(left, right):\n    result = []\n    WHILE left AND right are not empty:\n        IF left[0] <= right[0]:\n            APPEND REMOVE_FIRST(left) TO result\n        ELSE:\n            APPEND REMOVE_FIRST(right) TO result\n    APPEND remaining elements of left TO result\n    APPEND remaining elements of right TO result\n    RETURN result\n\nINPUT N\nA = DIGITS_OF(N)\nA = MergeSort(A)\nOUTPUT JOIN(A)",
+    "question": "Using the poster’s Baud Rate as N, what five-digit output does the MergeSort pseudocode produce?"
+  }
+]

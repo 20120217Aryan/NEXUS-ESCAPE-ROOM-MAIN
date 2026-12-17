@@ -1,0 +1,35 @@
+# Local Python environment and compiled files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded models, generated speech, runtime logs and installed dependencies
+.runtime/
+models/
+node_modules/
+*.log
+
+# Team records, live entrance settings and exports stay on the host computer.
+# Only the twelve fictional puzzle prop photographs are versioned here.
+data/*
+!data/props/
+data/props/*
+!data/props/*.jpg
+*.sqlite*
+*.db
+*.db-*
+backups/
+exports/
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXUS · Operator desk</title>
+  <link rel="stylesheet" href="/assets/operator.css">
+  <script src="/assets/operator.js" defer></script>
+</head>
+<body>
+  <main class="operator-shell">
+    <header class="window-title"><div><span class="app-symbol" aria-hidden="true">▤</span> NEXUS — Operator desk</div><a href="/" class="title-link">Return to player screen</a></header>
+    <nav class="menu-bar" aria-label="Operator sections"><button id="history-tab" aria-current="page" data-page="history">Team archive</button><button id="setup-tab" data-page="setup">Room setup</button><span>Local workstation</span></nav>
+    <div class="desk-heading"><div><p>Facility administration</p><h1>Operator desk</h1><div>Every team has its own saved investigation.</div></div><button id="refresh">Refresh archive</button></div>
+    <p id="desk-status" class="desk-status" role="status">Opening the local archive…</p>
+    <section id="history-page">
+      <div class="archive-layout">
+        <aside class="archive-sidebar">
+          <form id="new-team" class="new-team"><h2>Start a new team</h2><label for="team-name">Team name<input id="team-name" name="team_name" maxlength="80" placeholder="e.g. The Night Shift" required></label><label for="player-count">Number of players<input id="player-count" name="player_count" type="number" min="1" max="50" value="4" required></label><button type="submit" class="primary">Create team & open PC</button><p>Previous teams stay in the archive. Use “End session” to close an unfinished game.</p></form>
+          <div class="team-browser"><div class="list-heading"><h2>Saved teams</h2><span id="team-count">0</span></div><label for="team-search" class="search-label">Find a team<input type="search" id="team-search" placeholder="Name or session ID"></label><div id="team-list" class="team-list" aria-label="Saved team sessions"></div><button id="export-csv" class="wide">Export all results (.csv)</button></div>
+        </aside>
+        <section class="archive-main" aria-labelledby="session-heading">
+          <div id="no-selection" class="archive-empty"><span class="empty-icon" aria-hidden="true">▤</span><h2 id="session-heading">Select a team</h2><p>Choose a saved session to review its answers, conversations and full sequence of events.</p></div>
+          <div id="session-detail" hidden>
+            <div class="session-heading"><div><span id="session-outcome" class="outcome">Locked</span><h2 id="selected-name"></h2><p id="selected-id"></p></div><div class="session-actions"><button id="resume-team">Open player screen</button><a id="export-json" class="button" download>Export full record (.json)</a><button id="end-team">End session</button></div></div>
+            <dl class="session-facts"><div><dt>Started</dt><dd id="selected-created">—</dd></div><div><dt>Players</dt><dd id="selected-players">—</dd></div><div><dt>Evidence read</dt><dd id="selected-records">—</dd></div><div><dt>Hints used</dt><dd id="selected-hints">—</dd></div><div><dt>Finished</dt><dd id="selected-ended">—</dd></div></dl>
+            <details id="saved-notes" class="saved-notes"><summary>Team notebook</summary><p id="selected-notes"></p></details>
+            <div class="timeline-heading"><h3>Activity record</h3><span id="event-count"></span></div><p class="timeline-caption">Times are shown in this computer’s local time. All recorded events are included.</p><ol id="event-list" class="event-list" aria-label="Chronological team activity"></ol>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section id="setup-page" hidden>
+      <form id="room-setup" class="room-setup"><div class="setup-intro"><span class="setup-icon" aria-hidden="true">⚙</span><div><h2>Room setup</h2><p>These settings are for the operator. Keep this page away from players.</p></div></div><div class="setup-warning"><strong>Configure your real entrance clues.</strong><p>23:49 and 409 are demonstration values. Replace them with the two clues supplied by your other rooms before running the game.</p></div><fieldset><legend>Computer entrance keys</legend><p>All three keys must match before NEXUS awakens. Choose the label and value for each field. Letters are case-insensitive.</p><div class="setup-grid"><label for="key-one-label">First field label<input id="key-one-label" maxlength="60" required></label><label for="key-one">First key<input id="key-one" maxlength="100" autocomplete="off" required></label><label for="key-two-label">Second field label<input id="key-two-label" maxlength="60" required></label><label for="key-two">Second key<input id="key-two" maxlength="100" autocomplete="off" required></label><label for="key-three-label">Third field label<input id="key-three-label" maxlength="60" required></label><label for="card-code">Third key<input id="card-code" maxlength="100" autocomplete="off" required></label></div></fieldset><fieldset><legend>Investigation timer</legend><label for="duration">Time limit in minutes<input id="duration" type="number" min="1" max="120" step="1" required></label><p>Applies to new teams. Existing teams keep their original timer.</p></fieldset><div class="setup-save"><button type="submit" class="primary">Save room settings</button><span id="setup-status" role="status">Loading settings…</span></div></form>
+    </section>
+    <details class="prop-reference"><summary>Physical prop reference / organizer answers</summary><p id="prop-common"></p><div class="prop-scroll"><table><thead><tr><th>Scientist</th><th>Specialization</th><th>Above barcode</th></tr></thead><tbody id="prop-roster"></tbody></table></div><p id="prop-fixed"></p><a href="/api/operator/props" target="_blank">Open complete extracted data</a></details>
+    <footer class="status-bar"><span><i aria-hidden="true"></i> Saved on this laptop</span><span id="archive-total">NEXUS local archive</span><span>Operator access · local only</span></footer>
+  </main>
+</body>
+</html>
